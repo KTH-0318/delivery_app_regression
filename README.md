@@ -12,7 +12,7 @@
 
 VIF·Shapiro-Wilk·Cook's Distance 진단 후, 해석이 명확한 H1 모형을 최종 선택 (R² 약 8% — 설명력 한계 명시)
 
-**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/39083f9aaedb801895d4e2b30db5907b)**
+**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/1-30983f9aaedb83e6b1380153ab44d994)**
 
 **논문 · 설문지 · 설문 결과 → [Google Drive](https://drive.google.com/drive/folders/18yP_VIj4KyfTeRwM1jEHtHnY82I_TSbW)**
 
